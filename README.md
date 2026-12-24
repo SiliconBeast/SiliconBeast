@@ -14,7 +14,7 @@
   <br>
   <sub>Project sheets:
   <a href="https://suvir.framer.website/signalscout">SignalScout</a> ·
-  <a href="https://suvir.framer.website/riscv">RISC-V SoC + GPU</a> ·
+  <a href="https://suvir.framer.website/riscv">RISC-V CPU</a> ·
   <a href="https://suvir.framer.website/wingman">Wingman</a> ·
   <a href="https://suvir.framer.website/resume">RF Telemetry Board</a> ·
   <a href="https://suvir.framer.website/#projects">BioTherma-AI</a></sub>
