@@ -13,9 +13,9 @@
   <a href="https://devpost.com/suvir1">Devpost</a>
   <br>
   <sub>Project sheets:
-  <a href="https://suvir.framer.website/projects/signalscout">SignalScout</a> ·
-  <a href="https://suvir.framer.website/projects/risc-v-soc-gpu">RISC-V SoC + GPU</a> ·
-  <a href="https://suvir.framer.website/projects/wingman">Wingman</a> ·
-  <a href="https://suvir.framer.website/projects/rf-telemetry-board">RF Telemetry Board</a> ·
-  <a href="https://suvir.framer.website/projects/biotherma-ai">BioTherma-AI</a></sub>
+  <a href="https://suvir.framer.website/signalscout">SignalScout</a> ·
+  <a href="https://suvir.framer.website/riscv">RISC-V SoC + GPU</a> ·
+  <a href="https://suvir.framer.website/wingman">Wingman</a> ·
+  <a href="https://suvir.framer.website/resume">RF Telemetry Board</a> ·
+  <a href="https://suvir.framer.website/#projects">BioTherma-AI</a></sub>
 </p>
